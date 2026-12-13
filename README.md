@@ -1,8 +1,36 @@
-# G-Eye – Diabetic Retinopathy Screening System
+# OptiScan – Diabetic Retinopathy Screening System
 
-An educational Diabetic Retinopathy screening prototype built with **React + Vite + Tailwind CSS + Recharts** on the frontend and **FastAPI + PyTorch + Pillow + NumPy + SQLite** on the backend.
+OptiScan aims to support early screening of diabetic retinopathy through automated retinal image analysis. It processes retinal fundus images and predicts the severity level using a trained deep learning model.
 
-> **Disclaimer:** G-Eye is an educational screening research prototype and is **not** a clinical diagnostic system. Displayed softmax outputs are uncalibrated model scores. Always consult a qualified ophthalmologist or healthcare professional for medical diagnosis.
+ ## Features
+
+Retinal image upload and analysis.
+
+CNN-based diabetic retinopathy classification.
+
+Five-class severity prediction.
+
+Prediction probabilities and result visualization.
+
+Screening dashboard.
+
+Prediction history and detailed result views.
+
+REST API integration between frontend and backend.
+##  System Architecture
+
+##  Tech Stack
+Component                Technologies
+
+Frontend                 React.js, Vite, Tailwind CSS, Recharts
+
+Backend                  Python, FastAPI
+
+Machine Learning         PyTorch, CNN
+
+Image Processing         Pillow, NumPy
+
+Database                 SQLite
 
 ## Project Structure
 
@@ -31,17 +59,45 @@ Optiscan/
     └── vite.config.js
 ```
 
-## Model Details
+## Dataset 
+## How to Run the Project
 
-- **Checkpoint**: `backend/models/dr_cnn_model.pth`
-- **Preprocessing**: RGB conversion → Resize `224 × 224` → Tensor `[0.0, 1.0]` (no additional normalization)
-- **Output Classes (`0` – `4`)**:
-  - `0`: `Mild`
-  - `1`: `Moderate`
-  - `2`: `No_DR`
-  - `3`: `Proliferate_DR`
-  - `4`: `Severe`
+Prerequisites
 
+Python
+Node.js and npm
+Git
+
+Backend Setup
+
+cd backend
+python -m venv .venv
+
+Activate the environment on Windows:
+
+.venv\Scripts\activate
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Start the backend:
+
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+Backend URL: http://127.0.0.1:8000
+
+API documentation: http://127.0.0.1:8000/docs
+
+Frontend Setup
+
+Open another terminal:
+
+cd frontend
+npm install
+npm run dev
+
+Open http://localhost:5173 in your browser.
 ## Running Locally
 
 ### 1. Backend (FastAPI + PyTorch)
@@ -57,5 +113,7 @@ cd backend
 cd frontend
 npm run dev
 ```
-
 Then open `http://localhost:5173`.
+## Deployment
+Live Application: https://github.com/poojitha02-04/Optiscan
+
