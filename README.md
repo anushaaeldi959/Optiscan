@@ -25,11 +25,12 @@ REST API integration between frontend and backend.
 
 | Component | Technologies |
 |---|---|
-| **Frontend** | React.js, Vite, Tailwind CSS, Recharts |
-| **Backend** | Python, FastAPI |
-| **Machine Learning** | PyTorch, CNN |
+| **Frontend** | React.js, React Router, Vite, Tailwind CSS, Recharts, Lucide React |
+| **Backend** | Python, FastAPI, Uvicorn, Pydantic |
+| **Machine Learning** | PyTorch, Convolutional Neural Network (CNN) |
 | **Image Processing** | Pillow, NumPy |
-| **Database** | SQLite |
+| **Database & Storage** | SQLite, Local File System |
+| **Testing** | Pytest, HTTPX, FastAPI TestClient |
 
 ## Project Structure
 
