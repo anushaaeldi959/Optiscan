@@ -66,7 +66,20 @@ Optiscan/
 
 ```
 
-## Dataset 
+## Dataset
+
+The project uses the [Diabetic Retinopathy Dataset from Kaggle](https://www.kaggle.com/datasets/shajinrp/diabetic-retinopathy), containing **3,554 retinal images** across five classes.
+
+| Class | Number of Images |
+|---|---:|
+| Mild | 527 |
+| Moderate | 395 |
+| No DR | 968 |
+| Proliferative DR | 1,089 |
+| Severe | 575 |
+| **Total** | **3,554** |
+
+The dataset is used to train the CNN model for five-class diabetic retinopathy classification.
 ## How to Run the Project
 
 ### Prerequisites
@@ -122,5 +135,5 @@ npm run dev
 ```
 Then open `http://localhost:5173`.
 ## Deployment
-Live Application: https://github.com/poojitha02-04/Optiscan
+Live Application: https://optiscan-ryde.vercel.app
 
