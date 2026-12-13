@@ -18,6 +18,7 @@ Prediction history and detailed result views.
 
 REST API integration between frontend and backend.
 ##  System Architecture
+<img width="3818" height="780" alt="image" src="https://github.com/user-attachments/assets/1067ecf7-59d7-4dd8-9887-e2c41d4d0c15" />
 
 ##  Tech Stack
 Component                Technologies
@@ -57,46 +58,47 @@ Optiscan/
     ├── index.html
     ├── package.json
     └── vite.config.js
+
 ```
 
 ## Dataset 
 ## How to Run the Project
 
-Prerequisites
+### Prerequisites
 
 Python
 Node.js and npm
 Git
 
-Backend Setup
-
+### Backend Setup
+```powershell
 cd backend
 python -m venv .venv
-
-Activate the environment on Windows:
-
+```
+### Activate the environment on Windows:
+```powershell
 .venv\Scripts\activate
-
-Install dependencies:
-
+```
+### Install dependencies:
+```powershell
 pip install -r requirements.txt
-
-Start the backend:
-
+```
+### Start the backend:
+```powershell
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+### Backend URL: http://127.0.0.1:8000
 
-Backend URL: http://127.0.0.1:8000
+### API documentation: http://127.0.0.1:8000/docs
 
-API documentation: http://127.0.0.1:8000/docs
-
-Frontend Setup
+### Frontend Setup
 
 Open another terminal:
-
+```powershell
 cd frontend
 npm install
 npm run dev
-
+```
 Open http://localhost:5173 in your browser.
 ## Running Locally
 
