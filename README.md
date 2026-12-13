@@ -20,18 +20,16 @@ REST API integration between frontend and backend.
 ##  System Architecture
 <img width="3818" height="780" alt="image" src="https://github.com/user-attachments/assets/1067ecf7-59d7-4dd8-9887-e2c41d4d0c15" />
 
-##  Tech Stack
-Component                Technologies
 
-Frontend                 React.js, Vite, Tailwind CSS, Recharts
+## Tech Stack
 
-Backend                  Python, FastAPI
-
-Machine Learning         PyTorch, CNN
-
-Image Processing         Pillow, NumPy
-
-Database                 SQLite
+| Component | Technologies |
+|---|---|
+| **Frontend** | React.js, Vite, Tailwind CSS, Recharts |
+| **Backend** | Python, FastAPI |
+| **Machine Learning** | PyTorch, CNN |
+| **Image Processing** | Pillow, NumPy |
+| **Database** | SQLite |
 
 ## Project Structure
 
@@ -39,25 +37,31 @@ Database                 SQLite
 Optiscan/
 ├── backend/
 │   ├── app/
-│   │   ├── config.py        # Class labels, paths, preprocessing constants
-│   │   ├── database.py      # SQLite persistence for prediction history
-│   │   ├── main.py          # FastAPI routes (/health, /predict, /history, /history/{id})
-│   │   ├── model.py         # Exact RetinalDRCNN architecture & preprocessing
-│   │   └── schemas.py       # Pydantic API schemas
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── main.py
+│   │   ├── model.py
+│   │   └── schemas.py
 │   ├── models/
-│   │   └── dr_cnn_model.pth # Kaggle-trained PyTorch CNN weights
+│   │   └── dr_cnn_model.pth
 │   ├── tests/
-│   │   └── test_api.py      # Pytest test suite
+│   │   └── test_api.py
 │   └── requirements.txt
-└── frontend/
-    ├── src/
-    │   ├── api/client.js
-    │   ├── components/
-    │   ├── constants/drClasses.js
-    │   └── pages/
-    ├── index.html
-    ├── package.json
-    └── vite.config.js
+│
+├── frontend/
+│   ├── src/
+│   │   ├── api/
+│   │   │   └── client.js
+│   │   ├── components/
+│   │   ├── constants/
+│   │   │   └── drClasses.js
+│   │   └── pages/
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── .gitignore
+└── README.md
 
 ```
 
