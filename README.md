@@ -2,24 +2,22 @@
 
 OptiScan aims to support early screening of diabetic retinopathy through automated retinal image analysis. It processes retinal fundus images and predicts the severity level using a trained deep learning model.
 
- ## Features
 
-Retinal image upload and analysis.
+**Live Application:** https://optiscan-ryde.vercel.app
 
-CNN-based diabetic retinopathy classification.
+## Features
 
-Five-class severity prediction.
+- Retinal image upload and analysis
+- CNN-based diabetic retinopathy classification
+- Five-class severity prediction
+- Prediction probabilities and result visualization
+- Screening dashboard
+- Prediction history and detailed result views
+- REST API integration between frontend and backend
 
-Prediction probabilities and result visualization.
+## System Architecture
 
-Screening dashboard.
-
-Prediction history and detailed result views.
-
-REST API integration between frontend and backend.
-##  System Architecture
-<img width="3818" height="780" alt="image" src="https://github.com/user-attachments/assets/1067ecf7-59d7-4dd8-9887-e2c41d4d0c15" />
-
+<img width="3818" height="780" alt="System Architecture" src="https://github.com/user-attachments/assets/1067ecf7-59d7-4dd8-9887-e2c41d4d0c15" />
 
 ## Tech Stack
 
@@ -63,7 +61,6 @@ Optiscan/
 │
 ├── .gitignore
 └── README.md
-
 ```
 
 ## Dataset
@@ -80,60 +77,40 @@ The project uses the [Diabetic Retinopathy Dataset from Kaggle](https://www.kagg
 | **Total** | **3,554** |
 
 The dataset is used to train the CNN model for five-class diabetic retinopathy classification.
+
 ## How to Run the Project
 
 ### Prerequisites
 
-Python
-Node.js and npm
-Git
+- Python 3.12
+- Node.js and npm
+- Git
 
-### Backend Setup
+### 1. Backend Setup (FastAPI + PyTorch)
+
 ```powershell
 cd backend
 python -m venv .venv
-```
-### Activate the environment on Windows:
-```powershell
 .venv\Scripts\activate
-```
-### Install dependencies:
-```powershell
 pip install -r requirements.txt
-```
-### Start the backend:
-```powershell
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
-### Backend URL: http://127.0.0.1:8000
 
-### API documentation: http://127.0.0.1:8000/docs
+- **Backend URL:** http://127.0.0.1:8000
+- **API Documentation:** http://127.0.0.1:8000/docs
 
-### Frontend Setup
+### 2. Frontend Setup (React + Vite)
 
 Open another terminal:
+
 ```powershell
 cd frontend
 npm install
 npm run dev
 ```
-Open http://localhost:5173 in your browser.
-## Running Locally
 
-### 1. Backend (FastAPI + PyTorch)
+Then open `http://localhost:5173` in your browser.
 
-```powershell
-cd backend
-.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
-```
-
-### 2. Frontend (React + Vite)
-
-```powershell
-cd frontend
-npm run dev
-```
-Then open `http://localhost:5173`.
 ## Deployment
-Live Application: https://optiscan-ryde.vercel.app
 
+- **Live Application:** https://optiscan-ryde.vercel.app
